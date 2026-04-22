@@ -1,15 +1,13 @@
-# ResumeIQ Issue Fix Tracker
-Progress: 0/8 - Fixing OCR, JSON undefined, app crash
+# ResumeIQ Fix Plan - Progress Tracker
 
-## Steps:
-1. ✅ Gather info (done)
-2. [ ] Check deps/Tesseract status
-3. [ ] Edit app.py for robust /analyze JSON error handling, fix port print, OCR fallback
-4. [ ] Edit README.md with Tesseract install guide
-5. [ ] Test `python app.py` → server starts
-6. [ ] Test `curl localhost:5000/health` → JSON with status
-7. [ ] Frontend test → green dot, no JSON undefined
-8. [ ] Full test scanned PDF → text extract → score → complete
+**Approved Plan Steps:**
+- [x] Gather file contents (app_fixed.py, app.py, frontend, READMEs)
+- [x] Confirm app_fixed.py has complete /analyze logic
+- [x] Create/edit TODO.md for tracking
+- [ ] Edit app_fixed.py: Add app.run(host='0.0.0.0', port=5000, debug=True)
+- [ ] Kill old servers, run fixed app_fixed.py
+- [ ] Test /health and /analyze endpoints
+- [ ] Confirm frontend green dot + full analysis works
+- [ ] Completion: localhost:5000 fully operational
 
-**Target:** App starts, handles scanned PDFs via OCR or fallback, always JSON response.
-
+**Current Status:** Ready to edit app_fixed.py for server binding.
